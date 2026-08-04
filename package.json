@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "command-line-args": "^6.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4",
+    "xmlbuilder2": "^4.0.3"
+  },
+  "name": "orbit-release-utils",
+  "version": "1.0.0",
+  "description": "Scripts used by SafeCircle to make the Orbit Browser release workflow a less painful process",
+  "main": "index.js",
+  "scripts": {
+    "build-flatpak": "ts-node flatpak-updates/index.ts"
+  },
+  "keywords": [],
+  "author": "SafeCircle",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/command-line-args": "^5.2.3"
+  }
+}
